@@ -1,0 +1,8 @@
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "@ba147b187bc4fe6b0a32690e82bd7c9cb5716a1f4e13bf9d501186671e3f6369.jsonld",
+  "type": "AnnotationPage",
+  "items": [
+    {"id":"urn:uuid:ba80ccb2-1c92-496a-be03-fae4a8628904","type":"Annotation","motivation":"commenting","created":"2026-11-28T15:26:39.245Z","modified":"2026-11-28T15:26:39.245Z","creator":{"id":"urn:kuraa:person:ba147b187bc4fe6b0a32690e82bd7c9cb5716a1f4e13bf9d501186671e3f6369","name":"Peter Graif","type":"Person"},"body":{"format":"text/markdown","purpose":"commenting","type":"TextualBody","value":"Big improvements coming in the next version"},"target":{"selector":[{"exact":"The app is quite slow to close. I know it has to finish syncing stuff, but now it just feels like it's bugging out. Maybe make a \"closing...\" loading screen or just figure out how to do that syncing beforehand...","prefix":" to be a double divider?\n\n- [ ] ","suffix":"\n\n- [ ] In settings, everything ","type":"TextQuoteSelector"},{"end":2324,"start":2112,"type":"TextPositionSelector"}],"source":"../untitled.md"}}
+  ]
+}
