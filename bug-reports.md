@@ -11,6 +11,7 @@ title: Bug Reports
 4. [x] The text box for the synopsis on the coarkboard has a little resize indicator even though it doesn't do anything (at least on the app)\
    *Fixed!*
 5. [ ] You need a way to resize an image
-6. [ ] You have currently 2 systems for dictionaries, the built-in apple one and the one you have... not sure if they both use the same backend system or if it's just using different popups...
+6. [ ] You have currently 2 systems for dictionaries, the built-in apple one and the one you have... not sure if they both use the same backend system or if it's just using different popups...\
+   *This is a consequence of electron, which packages the web app into a native binary. I hate it. I'm replacing it with another package soon.*
 
 ![Screenshot 2026 11 28 at 1.42.54 PM](bug-reports.md.files/screenshot-2026-11-28-at-1-42-54-pm.png)

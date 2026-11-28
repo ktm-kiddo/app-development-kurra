@@ -1,8 +1,0 @@
-{
-  "@context": "http://www.w3.org/ns/anno.jsonld",
-  "id": "@ba147b187bc4fe6b0a32690e82bd7c9cb5716a1f4e13bf9d501186671e3f6369.jsonld",
-  "type": "AnnotationPage",
-  "items": [
-    {"id":"urn:uuid:8340d2a4-f005-4275-a672-3282da73b72a","type":"Annotation","motivation":"commenting","created":"2026-11-28T15:16:52.022Z","modified":"2026-11-28T15:16:52.022Z","creator":{"id":"urn:kuraa:person:ba147b187bc4fe6b0a32690e82bd7c9cb5716a1f4e13bf9d501186671e3f6369","name":"Peter Graif","type":"Person"},"body":{"format":"text/markdown","purpose":"commenting","type":"TextualBody","value":"This is a consequence of electron, which packages the web app into a native binary. I hate it. I'm replacing it with another package soon."},"target":{"selector":[{"exact":"You have currently 2 systems for dictionaries, the built-in apple one and the one you have... not sure if they both use the same backend system or if it's just using different popups...","prefix":"a way to resize an image\n6. [ ] ","suffix":"\n\n![Screenshot 2026 11 28 at 1.4","type":"TextQuoteSelector"},{"end":1185,"start":1000,"type":"TextPositionSelector"}],"source":"../bug-reports.md"}}
-  ]
-}
