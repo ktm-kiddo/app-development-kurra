@@ -10,7 +10,7 @@ title: Feature Requests
 - [ ] When you push the "add" button, you should have an option to add a new folder. Currently, the only way to add a folder is to right click on the empty space where the documents go, then click add folder. It's kinda hard to find.\
   *Right now, you get that if your right click on the add button. Not the most discoverable, I know. Let me think about a way to make adding new folders more discoverable.*
 - [ ] I would change the font of the settings menu to the font here. It's good and it can kinda be your "style"...
-- [ ] The "Rename" icon when you hover over a document on the left sidebar is too detailed and hard to make out. Simplify the icon so it is easier.
+- [x] The "Rename" icon when you hover over a document on the left sidebar is too detailed and hard to make out. Simplify the icon so it is easier.
 - [ ] Make different ways to sort all your documents (name, last modified, last created...)
 - [ ] Double click on a document on the sidebar to change the name quickly
 - [x] Checkbox for to-do lists? Formatting???
