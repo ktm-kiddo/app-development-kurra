@@ -32,7 +32,8 @@ title: Feature Requests
 
 - [ ] The settings menu is quite messy, particularly for server settings. Also, at the top, there seems to be a double divider?
 
-- [ ] The app is quite slow to close. I know it has to finish syncing stuff, but now it just feels like it's bugging out. Maybe make a "closing..." loading screen or just figure out how to do that syncing beforehand...
+- [ ] The app is quite slow to close. I know it has to finish syncing stuff, but now it just feels like it's bugging out. Maybe make a "closing..." loading screen or just figure out how to do that syncing beforehand...\
+  *Big improvements incoming in the next version*
 
 - [ ] In settings, everything is REALLY wordy. The error messages are really long and could be made more concise.
 
