@@ -22,7 +22,8 @@ title: Feature Requests
 
 - [ ] Make the GUI for the editor so that you don't need to learn markdown. I would suggest a toggle able topbar that lets you select **bold** font SIZE and more...
 
-- [ ] I really don't like how when I close and reopen the app, the folders all reopen. I want there to be some sort of  memory - closed folders stay closed and open folders stay open.
+- [ ] I really don't like how when I close and reopen the app, the folders all reopen. I want there to be some sort of  memory - closed folders stay closed and open folders stay open.\
+  *Fixed in the next version*
 
 - [ ] Change the font??? Plz :)
 
