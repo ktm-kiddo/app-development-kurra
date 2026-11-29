@@ -9,6 +9,7 @@ title: Feature Requests
 - [ ] Make a few default color options for the cursor color for people who don't like to use the color picker.
 - [ ] When you push the "add" button, you should have an option to add a new folder. Currently, the only way to add a folder is to right click on the empty space where the documents go, then click add folder. It's kinda hard to find.
 - [ ] In the comments, I don't like how the comment emoji looks. Can you make it a more neutral icon?
+- [ ] Make different comments different colors randomly?
 - [ ] I would change the font of the settings menu to the font here. It's good and it can kinda be your "style"...
 - [ ] Make different ways to sort all your documents (name, last modified, last created...)
 - [ ] Double click on a document on the sidebar to change the name quickly
