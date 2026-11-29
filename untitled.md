@@ -10,12 +10,9 @@ title: Feature Requests
 - [ ] When you push the "add" button, you should have an option to add a new folder. Currently, the only way to add a folder is to right click on the empty space where the documents go, then click add folder. It's kinda hard to find.
 - [ ] In the comments, I don't like how the comment emoji looks. Can you make it a more neutral icon?
 - [ ] I would change the font of the settings menu to the font here. It's good and it can kinda be your "style"...
-- [x] The "Rename" icon when you hover over a document on the left sidebar is too detailed and hard to make out. Simplify the icon so it is easier.
 - [ ] Make different ways to sort all your documents (name, last modified, last created...)
 - [ ] Double click on a document on the sidebar to change the name quickly
-- [x] Checkbox for to-do lists? Formatting???
 - [ ] Need a way to select and delete multiple rows at once in a table... One at a time is **just not reasonable in this economy.**
-- [x] You should have a way to delete a folder and everything in it
 - [ ] Create a little "copy" button on the top right for R code (or code in general) so I can copy paste it all quickly.
 - [ ] Command 1 or command 2 to switch workspaces
 
