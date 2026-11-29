@@ -1,0 +1,8 @@
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "@76f2282a33919043164828c35188eed1d06ea7e2872db685a41353da927f807f.jsonld",
+  "type": "AnnotationPage",
+  "items": [
+    {"id":"urn:uuid:b831a0fe-7941-4442-ab7c-9533a3c11fee","type":"Annotation","motivation":"replying","created":"2026-11-29T02:25:22.054Z","modified":"2026-11-29T02:25:22.054Z","creator":{"color":"#d591ee","id":"urn:kuraa:person:76f2282a33919043164828c35188eed1d06ea7e2872db685a41353da927f807f","name":"Mateo Graif","type":"Person"},"body":{"format":"text/markdown","purpose":"replying","type":"TextualBody","value":"🦃"},"target":"urn:uuid:e30a803d-619b-43ab-8ae8-ea2d13cffc5a"}
+  ]
+}
