@@ -12,4 +12,5 @@ title: Bug Reports
    *This is a consequence of electron, which packages the web app into a native binary. I hate it. I'm replacing it with another package soon.*
 6. [ ] You need a way to close a sidebar like "history" with a little X
 7. [ ] If you are in a folder and click the add button it should create a file in that folder, not outside it
-8. [ ] To select the document title text, the space you have to the right and left of the text is very small. Can you widen it slightly?
+8. [ ] No way to stop sorting by name… love the feature though!
+9. [ ] To select the document title text, the space you have to the right and left of the text is very small. Can you widen it slightly?
