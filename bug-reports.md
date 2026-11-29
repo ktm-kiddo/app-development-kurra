@@ -6,7 +6,8 @@ title: Bug Reports
    *I'm planning a lot more for the annotations plugin, including splitting comments and codes into different plugins that are managed independently. I need to rejigger the architecture before that though, so this is just temporary.*
 2. [ ] It's kinda hard to see the difference between bold and not bold text on dark mode...\
    *This will come with a larger css/styles component.*
-3. [ ] If you push “comment” or “inline comment” but don’t type anything it should automatically disappear 
+3. [ ] If you push “comment” or “inline comment” but don’t type anything it should automatically disappear
 4. [ ] You have currently 2 systems for dictionaries, the built-in apple one and the one you have... not sure if they both use the same backend system or if it's just using different popups...\
    *This is a consequence of electron, which packages the web app into a native binary. I hate it. I'm replacing it with another package soon.*
 5. [ ] You need a way to close a sidebar like "history" with a little X
+6. [ ] If you do “bold
