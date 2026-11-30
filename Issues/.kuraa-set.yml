@@ -4,6 +4,7 @@ properties:
   - key: done
     name: Done
     type: checkbox
+    finishes: true
 views:
   - type: list
     titleAt: 1
