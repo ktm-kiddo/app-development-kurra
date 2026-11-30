@@ -8,5 +8,5 @@ views:
   - type: list
     titleAt: 1
     filter:
-      - key: title
-        op: contains
+      - key: done
+        op: checked
