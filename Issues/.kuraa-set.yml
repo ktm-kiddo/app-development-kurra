@@ -5,6 +5,7 @@ properties:
     name: Done
     type: checkbox
     finishes: true
+  - key: file.created
 views:
   - type: list
     titleAt: 1
