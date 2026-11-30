@@ -9,4 +9,4 @@ views:
     titleAt: 1
     filter:
       - key: done
-        op: unchecked
+        op: checked
