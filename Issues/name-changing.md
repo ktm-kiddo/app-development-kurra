@@ -1,6 +1,6 @@
 ---
 title: Name changing
-done: true
+done: false
 ---
 
 Changing your name in “You” doesn’t change your workspace name in “Workspace"
