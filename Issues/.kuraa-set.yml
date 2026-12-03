@@ -12,6 +12,9 @@ properties:
     options:
       - Feature
       - Bug
+  - key: level
+    name: Level
+    type: select
 views:
   - type: list
     titleAt: 1
