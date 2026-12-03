@@ -1,0 +1,8 @@
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "@ba147b187bc4fe6b0a32690e82bd7c9cb5716a1f4e13bf9d501186671e3f6369.jsonld",
+  "type": "AnnotationPage",
+  "items": [
+    {"id":"urn:uuid:b1af058b-2509-4359-96a3-0bbb480557e6","type":"Annotation","motivation":"commenting","created":"2026-12-03T12:06:07.128Z","modified":"2026-12-03T12:06:07.128Z","creator":{"color":"#30a46c","id":"urn:kuraa:person:ba147b187bc4fe6b0a32690e82bd7c9cb5716a1f4e13bf9d501186671e3f6369","name":"Peter","type":"Person"},"body":{"format":"text/markdown","purpose":"commenting","type":"TextualBody","value":"Styles are here! You can change pretty much anything you want."},"target":{"selector":[{"exact":"It's kinda hard to see the difference between bold and not bold text on dark mode...","prefix":" mode\ntype: Bug\ndone: true\n---\n\n","suffix":"\n","type":"TextQuoteSelector"},{"end":139,"start":55,"type":"TextPositionSelector"}],"source":"../bold-in-dark-mode.md","styleClass":"inline-comment"}}
+  ]
+}
