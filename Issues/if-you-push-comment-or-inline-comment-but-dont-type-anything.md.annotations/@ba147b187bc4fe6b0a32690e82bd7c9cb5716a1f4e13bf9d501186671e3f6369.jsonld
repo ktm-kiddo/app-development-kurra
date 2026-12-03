@@ -1,0 +1,8 @@
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "@ba147b187bc4fe6b0a32690e82bd7c9cb5716a1f4e13bf9d501186671e3f6369.jsonld",
+  "type": "AnnotationPage",
+  "items": [
+    {"id":"urn:uuid:9e61067e-48dd-4968-9099-0e6ece9efc65","type":"Annotation","motivation":"commenting","created":"2026-12-03T14:36:46.473Z","modified":"2026-12-03T14:36:46.473Z","creator":{"color":"#30a46c","id":"urn:kuraa:person:ba147b187bc4fe6b0a32690e82bd7c9cb5716a1f4e13bf9d501186671e3f6369","name":"Peter","type":"Person"},"body":{"format":"text/markdown","purpose":"commenting","type":"TextualBody","value":"asdf'"},"target":{"selector":[{"exact":"as","prefix":": m82bpi4t\ntype: Bug\n---\n\nTest\n\n","suffix":"\n","type":"TextQuoteSelector"},{"end":162,"start":160,"type":"TextPositionSelector"}],"source":"../if-you-push-comment-or-inline-comment-but-dont-type-anything.md"}}
+  ]
+}
