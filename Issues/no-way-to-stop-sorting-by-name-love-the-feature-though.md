@@ -4,3 +4,4 @@ kuraa-document-id: 61x7lkku
 type: Bug
 ---
 
+> Files now sort 
