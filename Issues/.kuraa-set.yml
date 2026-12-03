@@ -6,6 +6,9 @@ properties:
     type: checkbox
     finishes: true
   - key: file.created
+  - key: type
+    name: Type
+    type: select
 views:
   - type: list
     titleAt: 1
