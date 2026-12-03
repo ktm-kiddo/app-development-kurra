@@ -26,4 +26,4 @@ views:
     titleAt: 1
     sort:
       key: file.created
-      order: ascending
+      order: descending
