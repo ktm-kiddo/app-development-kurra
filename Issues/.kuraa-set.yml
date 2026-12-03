@@ -15,6 +15,7 @@ properties:
   - key: level
     name: Level
     type: select
+    default: Minor
     options:
       - Minor
       - Moderate
