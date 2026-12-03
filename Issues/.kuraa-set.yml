@@ -5,13 +5,13 @@ properties:
     name: Done
     type: checkbox
     finishes: true
-  - key: file.created
   - key: type
     name: Type
     type: select
     options:
       - Feature
       - Bug
+  - key: file.created
   - key: level
     name: Level
     type: select
