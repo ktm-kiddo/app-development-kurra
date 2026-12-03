@@ -8,6 +8,7 @@ properties:
   - key: type
     name: Type
     type: select
+    default: Bug
     options:
       - Feature
       - Bug
