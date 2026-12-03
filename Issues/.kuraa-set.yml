@@ -11,7 +11,6 @@ properties:
     options:
       - Feature
       - Bug
-  - key: file.created
   - key: level
     name: Level
     type: select
@@ -19,6 +18,7 @@ properties:
       - Low
       - Medium
       - High
+  - key: file.created
 views:
   - type: list
     titleAt: 1
