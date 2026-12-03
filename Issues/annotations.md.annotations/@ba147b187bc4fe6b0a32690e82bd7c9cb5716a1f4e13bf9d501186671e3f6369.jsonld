@@ -1,0 +1,8 @@
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "@ba147b187bc4fe6b0a32690e82bd7c9cb5716a1f4e13bf9d501186671e3f6369.jsonld",
+  "type": "AnnotationPage",
+  "items": [
+    {"id":"urn:uuid:29568359-1f17-403d-8728-740a312fb73b","type":"Annotation","motivation":"commenting","created":"2026-12-03T12:01:36.436Z","modified":"2026-12-03T12:01:36.436Z","creator":{"color":"#30a46c","id":"urn:kuraa:person:ba147b187bc4fe6b0a32690e82bd7c9cb5716a1f4e13bf9d501186671e3f6369","name":"Peter Graif","type":"Person"},"body":{"format":"text/markdown","purpose":"commenting","type":"TextualBody","value":"I’ve split codes and comments into separate components"},"target":{"selector":[{"exact":"There is no point turning annotations on when you can keep the settings for comments and coding off","prefix":"tle: Annotations\ntype: Bug\n---\n\n","suffix":"\n","type":"TextQuoteSelector"},{"end":137,"start":38,"type":"TextPositionSelector"}],"source":"../annotations.md","styleClass":"inline-comment"}}
+  ]
+}
