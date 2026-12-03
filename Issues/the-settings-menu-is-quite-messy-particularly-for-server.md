@@ -3,5 +3,7 @@ title: The settings menu is quite messy, particularly for server settings. Also,
 kuraa-document-id: sm1xbazu
 type: Feature
 level: Moderate
+done: true
 ---
 
+> Cleaned up. More work to do.
