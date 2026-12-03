@@ -48,3 +48,5 @@ title: Feature Requests
 - [ ] Are you able to make it so that you can share only one file? View only for example... I want to be able to share one file with another person, and they can open it in a web browser and see it.
 
 ## Major
+
+More typing...
