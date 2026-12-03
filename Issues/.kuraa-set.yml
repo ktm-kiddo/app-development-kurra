@@ -15,9 +15,9 @@ properties:
     name: Level
     type: select
     options:
-      - Low
-      - Medium
-      - High
+      - Minor
+      - Moderate
+      - Major
   - key: file.created
 views:
   - type: list
