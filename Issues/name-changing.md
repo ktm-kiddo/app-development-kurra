@@ -1,6 +1,6 @@
 ---
 title: Name changing
-done: false
+done: true
 type: Bug
 ---
 
