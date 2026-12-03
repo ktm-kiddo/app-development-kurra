@@ -27,3 +27,4 @@ views:
     filter:
       - key: type
         op: is
+        value: Feature
