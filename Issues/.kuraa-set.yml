@@ -15,6 +15,10 @@ properties:
   - key: level
     name: Level
     type: select
+    options:
+      - Low
+      - Medium
+      - High
 views:
   - type: list
     titleAt: 1
