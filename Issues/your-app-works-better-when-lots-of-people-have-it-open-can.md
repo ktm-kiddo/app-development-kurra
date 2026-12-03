@@ -3,5 +3,7 @@ title: Your app works better when lots of people have it open. Can you make it s
 kuraa-document-id: g6tkwg5p
 type: Feature
 level: Moderate
+done: true
 ---
 
+> I set up a menu bar icon. Still deciding how exactly it should work, but it’s there!
