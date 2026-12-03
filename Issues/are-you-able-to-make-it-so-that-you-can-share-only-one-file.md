@@ -3,6 +3,7 @@ title: Are you able to make it so that you can share only one file? View only fo
 kuraa-document-id: amcihm3n
 type: Feature
 level: Moderate
+done: true
 ---
 
 > Check out “Publish”!
