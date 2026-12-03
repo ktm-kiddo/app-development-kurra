@@ -3,5 +3,7 @@ title: The app is quite slow to close. I know it has to finish syncing stuff, bu
 kuraa-document-id: 7k58y8ix
 type: Feature
 level: Moderate
+done: true
 ---
 
+> Much, much faster now. Let me know if you’re still having problems.
