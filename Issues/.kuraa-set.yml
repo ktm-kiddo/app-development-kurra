@@ -24,7 +24,3 @@ properties:
 views:
   - type: list
     titleAt: 1
-    filter:
-      - key: type
-        op: is
-        value: Feature
