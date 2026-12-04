@@ -4,6 +4,7 @@ kuraa-document-id: q3r2vy7d
 level: Moderate
 type: Feature
 importance-to-mateo: SO IMPORTANT
+done: true
 ---
 
 I’m thinking for the web app, and for the server? Possibly mobile too?
