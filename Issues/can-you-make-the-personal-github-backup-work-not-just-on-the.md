@@ -6,3 +6,4 @@ type: Feature
 importance-to-mateo: SO IMPORTANT
 ---
 
+I’m thinking for the web app, and for the server? Possibly mobile too?
