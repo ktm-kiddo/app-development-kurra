@@ -7,5 +7,7 @@ Currently the process is:
 
 - Create the workspace on my mac
 - Add it to every single computer I own individually
-- Add it 
-- 
+- Add it to the server
+- Create a GitHub repo and use that as a backup
+
+Any possible way to make this quicker?
