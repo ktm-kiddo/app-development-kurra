@@ -36,5 +36,5 @@ views:
     titleAt: 1
     hideFinished: true
     sort:
-      key: file.created
-      order: descending
+      key: type
+      order: ascending
