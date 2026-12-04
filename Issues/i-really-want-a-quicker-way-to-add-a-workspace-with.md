@@ -9,7 +9,7 @@ type: Feature
 Currently the process is:
 
 - Create the workspace on my mac
-- Add it to every single computer I own individually
+- **Add it to every single computer I own individually. That includes phone, iPad, Mac, safari, chrome…**
 - Add it to the server
 - Create a GitHub repo and use that as a backup
 
