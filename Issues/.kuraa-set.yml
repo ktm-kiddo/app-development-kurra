@@ -24,6 +24,7 @@ properties:
   - key: importance-to-mateo
     name: Importance To Mateo
     type: select
+    default: Little
     options:
       - Little
       - Big
