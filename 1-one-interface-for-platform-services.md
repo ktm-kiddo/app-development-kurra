@@ -1,5 +1,5 @@
 ---
-title: 1 · One interface for platform services
+title: 1. One interface for platform services
 kuraa-document-id: 0thl04a8
 ---
 
