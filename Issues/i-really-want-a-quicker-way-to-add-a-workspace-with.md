@@ -14,3 +14,5 @@ Currently the process is:
 - Create a GitHub repo and use that as a backup
 
 Any possible way to make this quicker?
+
+I think if a user is logged in, they should just have all their workspaces ect. just automatically sync. That means any “Mateos” will all have the same workspaces
