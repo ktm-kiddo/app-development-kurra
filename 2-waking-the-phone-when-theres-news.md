@@ -1,6 +1,6 @@
 ---
 title: "2. Waking the Phone when there’s news"
-kuraa-document-id: gdf0em4h
+kuraa-document-id: ktb50nwc
 ---
 
 Design how a phone learns a workspace changed while Kuraa is in the background. Start with a design, not code.
