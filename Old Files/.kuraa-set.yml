@@ -1,0 +1,5 @@
+# Kuraa’s document set: this folder’s documents seen as one. Its properties are fields of
+# each document’s header (a default where a document has none); its views, how they are shown.
+properties: []
+views:
+  - type: list
