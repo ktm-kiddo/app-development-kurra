@@ -25,6 +25,3 @@ views:
   - type: list
     titleAt: 1
     hideFinished: true
-    sort:
-      key: file.created
-      order: descending
