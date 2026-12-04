@@ -24,6 +24,12 @@ properties:
   - key: importance-to-mateo
     name: Importance To Mateo
     type: select
+    options:
+      - Little
+      - Big
+      - Massive
+      - SO IMPORTANT
+      - PLEASE DO THIS ALREADY
 views:
   - type: list
     titleAt: 1
