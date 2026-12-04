@@ -27,4 +27,4 @@ views:
     hideFinished: true
     sort:
       key: file.created
-      order: ascending
+      order: descending
