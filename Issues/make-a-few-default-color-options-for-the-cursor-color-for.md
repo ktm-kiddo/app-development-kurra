@@ -3,5 +3,6 @@ title: Make a few default color options for the cursor color for people who don'
 kuraa-document-id: r2jfj6bb
 type: Feature
 level: Minor
+done: true
 ---
 
