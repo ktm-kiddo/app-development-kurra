@@ -21,6 +21,9 @@ properties:
       - Moderate
       - Major
   - key: file.created
+  - key: importance-to-mateo
+    name: Importance To Mateo
+    type: select
 views:
   - type: list
     titleAt: 1
