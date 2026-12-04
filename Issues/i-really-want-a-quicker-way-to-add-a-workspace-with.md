@@ -4,6 +4,7 @@ kuraa-document-id: rydosm6d
 importance-to-mateo: SO IMPORTANT
 level: Moderate
 type: Feature
+done: true
 ---
 
 Currently the process is:
