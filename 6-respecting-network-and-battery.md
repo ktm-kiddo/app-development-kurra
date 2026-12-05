@@ -17,7 +17,7 @@ Start with an inventory of what Kuraa does in the background: dialling devices a
 
 \- how the shell reports the signal to the host and the page
 
-\- what each kind of work does under each state
+\- what each kind of work does under each state *italics* 
 
 Another thread may be designing one interface for platform services (power and network state among them). Check docs/decisions and .claude/worktrees/ for its record first, and plan for the signal to come through that interface.
 
