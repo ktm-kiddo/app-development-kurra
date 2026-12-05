@@ -3,3 +3,4 @@ title: Need a way to view some sample text to see the effect of changing things 
 kuraa-document-id: ucdxy3x1
 ---
 
+Currently you need to frantically switch between the settings menu and the text until you reach a good balance 
