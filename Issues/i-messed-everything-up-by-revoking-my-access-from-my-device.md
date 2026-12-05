@@ -3,3 +3,4 @@ title: I messed everything up by revoking my access from my device. Now, I have 
 kuraa-document-id: 70e8x5y4
 ---
 
+![Screenshot 2026 12 05 at 1.40.24 PM](i-messed-everything-up-by-revoking-my-access-from-my-device.md.files/screenshot-2026-12-05-at-1-40-24-pm.png)
