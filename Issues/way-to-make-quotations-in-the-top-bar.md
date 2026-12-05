@@ -1,7 +1,6 @@
 ---
 title: "Topbar number list looks odd"
 kuraa-document-id: acdvgfqt
-type: Feature
 ---
 
 Is that supposed to be a 123?
