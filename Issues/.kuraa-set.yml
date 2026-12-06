@@ -9,6 +9,7 @@ properties:
   - key: in-process
     name: In Process
     type: checkbox
+    page: true
   - key: type
     name: Type
     type: select
