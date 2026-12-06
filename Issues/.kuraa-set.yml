@@ -31,10 +31,10 @@ properties:
       - Massive
       - SO IMPORTANT
       - PLEASE DO THIS ALREADY
-  - key: file.modified
   - key: in-process
     name: In Process
     type: checkbox
+  - key: file.modified
 views:
   - type: list
     titleAt: 1
