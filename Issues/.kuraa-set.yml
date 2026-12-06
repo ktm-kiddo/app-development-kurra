@@ -41,5 +41,5 @@ views:
     titleAt: 2
     hideFinished: true
     sort:
-      key: file.modified
-      order: descending
+      key: file.created-by
+      order: ascending
