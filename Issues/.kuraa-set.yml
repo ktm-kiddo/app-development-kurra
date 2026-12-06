@@ -30,7 +30,6 @@ properties:
       - Massive
       - SO IMPORTANT
       - PLEASE DO THIS ALREADY
-  - key: file.created
   - key: file.modified
 views:
   - type: list
