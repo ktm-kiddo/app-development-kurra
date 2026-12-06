@@ -1,5 +1,5 @@
 ---
-title: "I’m pretty sure the “created by” column is lying? OI’m pretty sure I created most if not all of these issues, not this-gavagai."
+title: "I’m pretty sure the “created by” column is lying? I’m pretty sure I created most if not all of these issues, not this-gavagai."
 kuraa-document-id: 8oljcx1c
 ---
 
