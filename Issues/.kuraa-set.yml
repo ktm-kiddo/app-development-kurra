@@ -32,6 +32,9 @@ properties:
       - SO IMPORTANT
       - PLEASE DO THIS ALREADY
   - key: file.modified
+  - key: in-process
+    name: In Process
+    type: checkbox
 views:
   - type: list
     titleAt: 1
