@@ -3,3 +3,6 @@ title: There is SO much unneeded text in your app
 kuraa-document-id: bmqzn0x6
 ---
 
+Some examples:
+
+![Screenshot 2026 12 06 at 5.53.15 PM](there-is-so-much-unneeded-text-in-your-app.md.files/screenshot-2026-12-06-at-5-53-15-pm.png)
