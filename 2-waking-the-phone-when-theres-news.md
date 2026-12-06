@@ -3,6 +3,8 @@ title: "2. Waking the Phone when there’s news"
 kuraa-document-id: ktb50nwc
 ---
 
+# Here’s a layer to add in
+
 Design how a phone learns a workspace changed while Kuraa is in the background. Start with a design, not code.
 
 Today a phone syncs only while open, plus iOS's occasional background refresh (docs/decisions/0327). So it is often behind when opened. The likely fix is a silent push notification: something sends one when a workspace changes, and the phone wakes for about 30 seconds and fetches.
