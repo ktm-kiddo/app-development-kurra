@@ -1,6 +1,11 @@
 # Kuraa’s document set: this folder’s documents seen as one. Its properties are fields of
 # each document’s header (a default where a document has none); its views, how they are shown.
 properties:
+  - key: done
+    name: Done
+    type: checkbox
+    finishes: true
+    page: true
   - key: type
     name: Type
     type: select
@@ -8,11 +13,6 @@ properties:
     options:
       - Feature
       - Bug
-  - key: done
-    name: Done
-    type: checkbox
-    finishes: true
-    page: true
   - key: level
     name: Level
     type: select
