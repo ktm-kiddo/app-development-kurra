@@ -6,6 +6,9 @@ properties:
     type: checkbox
     finishes: true
     page: true
+  - key: in-process
+    name: In Process
+    type: checkbox
   - key: type
     name: Type
     type: select
@@ -13,9 +16,6 @@ properties:
     options:
       - Feature
       - Bug
-  - key: in-process
-    name: In Process
-    type: checkbox
   - key: level
     name: Level
     type: select
