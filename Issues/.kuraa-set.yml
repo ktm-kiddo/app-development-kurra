@@ -31,5 +31,5 @@ views:
   - type: list
     hideFinished: true
     sort:
-      key: type
+      key: file.modified
       order: ascending
