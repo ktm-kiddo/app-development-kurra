@@ -2,6 +2,7 @@
 title: There is SO much unneeded text in your app
 kuraa-document-id: bmqzn0x6
 type: Feature
+level: Moderate
 ---
 
 Some examples:
