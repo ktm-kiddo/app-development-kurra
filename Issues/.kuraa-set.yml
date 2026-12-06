@@ -27,6 +27,9 @@ properties:
       - SO IMPORTANT
       - PLEASE DO THIS ALREADY
   - key: file.modified
+  - key: done
+    name: Done
+    type: checkbox
 views:
   - type: list
     hideFinished: true
