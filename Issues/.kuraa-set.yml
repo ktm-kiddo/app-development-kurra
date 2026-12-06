@@ -8,6 +8,11 @@ properties:
     options:
       - Feature
       - Bug
+  - key: done
+    name: Done
+    type: checkbox
+    finishes: true
+    page: true
   - key: level
     name: Level
     type: select
@@ -16,11 +21,6 @@ properties:
       - Minor
       - Moderate
       - Major
-  - key: done
-    name: Done
-    type: checkbox
-    finishes: true
-    page: true
   - key: importance-to-mateo
     name: Importance To Mateo
     type: select
