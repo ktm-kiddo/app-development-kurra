@@ -35,6 +35,7 @@ properties:
       - SO IMPORTANT
       - PLEASE DO THIS ALREADY
   - key: file.modified
+  - key: file.created-by
 views:
   - type: list
     titleAt: 2
