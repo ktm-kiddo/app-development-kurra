@@ -21,6 +21,9 @@ properties:
       - Minor
       - Moderate
       - Major
+  - key: in-process
+    name: In Process
+    type: checkbox
   - key: importance-to-mateo
     name: Importance To Mateo
     type: select
@@ -31,9 +34,6 @@ properties:
       - Massive
       - SO IMPORTANT
       - PLEASE DO THIS ALREADY
-  - key: in-process
-    name: In Process
-    type: checkbox
   - key: file.modified
 views:
   - type: list
