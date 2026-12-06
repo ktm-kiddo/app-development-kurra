@@ -3,4 +3,4 @@ title: Until you add a column to a document set, the “columns” modal always 
 kuraa-document-id: 9195sgdx
 ---
 
-After you have created a column, the default position is off
+.After you have created a column, the default position is off
