@@ -13,6 +13,9 @@ properties:
     options:
       - Feature
       - Bug
+  - key: in-process
+    name: In Process
+    type: checkbox
   - key: level
     name: Level
     type: select
@@ -21,9 +24,6 @@ properties:
       - Minor
       - Moderate
       - Major
-  - key: in-process
-    name: In Process
-    type: checkbox
   - key: importance-to-mateo
     name: Importance To Mateo
     type: select
