@@ -39,3 +39,6 @@ views:
   - type: list
     titleAt: 2
     hideFinished: true
+    sort:
+      key: file.modified
+      order: ascending
