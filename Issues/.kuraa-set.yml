@@ -32,4 +32,4 @@ views:
     hideFinished: true
     sort:
       key: file.modified
-      order: ascending
+      order: descending
