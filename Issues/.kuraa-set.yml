@@ -16,6 +16,11 @@ properties:
       - Minor
       - Moderate
       - Major
+  - key: done
+    name: Done
+    type: checkbox
+    finishes: true
+    page: true
   - key: importance-to-mateo
     name: Importance To Mateo
     type: select
@@ -26,11 +31,6 @@ properties:
       - Massive
       - SO IMPORTANT
       - PLEASE DO THIS ALREADY
-  - key: done
-    name: Done
-    type: checkbox
-    finishes: true
-    page: true
   - key: file.modified
 views:
   - type: list
