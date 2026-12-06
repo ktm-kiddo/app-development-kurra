@@ -30,6 +30,8 @@ properties:
   - key: done
     name: Done
     type: checkbox
+    finishes: true
+    page: true
 views:
   - type: list
     hideFinished: true
