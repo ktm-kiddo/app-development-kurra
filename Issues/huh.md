@@ -2,6 +2,7 @@
 title: Huh???
 kuraa-document-id: qdrb3pzd
 in-process: true
+done: true
 ---
 
 ![](huh.md.files/pasted-2026-12-07.png)
