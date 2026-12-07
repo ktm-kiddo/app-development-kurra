@@ -2,6 +2,7 @@
 title: Ways to edit the export (to .html, .pdf) to make it look better
 kuraa-document-id: xf52lvil
 type: Feature
+level: Major
 ---
 
 I want to be able to preview the pdf
