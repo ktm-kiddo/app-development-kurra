@@ -5,6 +5,7 @@ type: Feature
 level: Moderate
 icon: 😀
 in-process: true
+done: true
 ---
 
 Some examples:
