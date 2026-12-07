@@ -3,6 +3,7 @@ title: This columns tab is really messy. Maybe take inspiration from notion to m
 kuraa-document-id: i5luc02q
 type: Feature
 in-process: true
+done: true
 ---
 
 ![](this-columns-tab-is-really-messy-maybe-take-inspiration-from.md.files/pasted-2026-12-06.png){width=88%}
