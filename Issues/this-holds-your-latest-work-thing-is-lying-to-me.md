@@ -2,6 +2,7 @@
 title: This “Holds your latest work" thing is lying to me
 kuraa-document-id: wzmo2pi3
 in-process: true
+done: true
 ---
 
 ![Screenshot 2026 12 06 at 6.02.29 PM](this-holds-your-latest-work-thing-is-lying-to-me.md.files/screenshot-2026-12-06-at-6-02-29-pm.png)\
