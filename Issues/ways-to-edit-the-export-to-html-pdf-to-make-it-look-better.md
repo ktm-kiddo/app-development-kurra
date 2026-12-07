@@ -4,6 +4,7 @@ kuraa-document-id: xf52lvil
 type: Feature
 level: Major
 in-process: true
+done: true
 ---
 
 I want to be able to preview the pdf
