@@ -3,3 +3,4 @@ title: When you add a workspace (at least to the website) it doesn't pop up in t
 kuraa-document-id: gz9noxur
 ---
 
+![](when-you-add-a-workspace-at-least-to-the-website-it-doesnt.md.files/pasted-2026-12-08.png)
