@@ -3,6 +3,6 @@
   "id": "@ba147b187bc4fe6b0a32690e82bd7c9cb5716a1f4e13bf9d501186671e3f6369.jsonld",
   "type": "AnnotationPage",
   "items": [
-    {"id":"urn:uuid:92790442-afa0-4f5a-a0e0-66c0c8c93dc9","type":"Annotation","motivation":"commenting","created":"2026-12-03T03:08:55.651Z","modified":"2026-12-03T03:08:55.651Z","creator":{"color":"#30a46c","id":"urn:kuraa:person:ba147b187bc4fe6b0a32690e82bd7c9cb5716a1f4e13bf9d501186671e3f6369","name":"Peter Graif","type":"Person"},"body":{"format":"text/markdown","purpose":"commenting","type":"TextualBody","value":"Hi there"},"target":{"selector":[{"exact":"text","prefix":" ] To select the document title ","suffix":", the space you have to the righ","type":"TextQuoteSelector"},{"end":314,"start":310,"type":"TextPositionSelector"}],"source":"../bug-reports.md"}}
+    {"id":"urn:uuid:92790442-afa0-4f5a-a0e0-66c0c8c93dc9","type":"Annotation","motivation":"commenting","created":"2026-12-03T03:08:55.651Z","modified":"2026-12-03T03:08:55.651Z","creator":{"color":"#30a46c","id":"urn:kuraa:person:ba147b187bc4fe6b0a32690e82bd7c9cb5716a1f4e13bf9d501186671e3f6369","name":"Peter Graif","type":"Person"},"body":{"format":"text/markdown","purpose":"commenting","type":"TextualBody","value":"Hi there"},"target":{"selector":[{"exact":"text","prefix":" ] To select the document title ","suffix":", the space you have to the righ","type":"TextQuoteSelector"},{"end":314,"start":310,"type":"TextPositionSelector"}],"source":"../bug-reports.Rmd"}}
   ]
 }
