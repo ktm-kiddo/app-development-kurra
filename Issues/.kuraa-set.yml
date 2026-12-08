@@ -35,13 +35,9 @@ properties:
       - Massive
       - SO IMPORTANT
       - PLEASE DO THIS ALREADY
-  - key: file.modified
 views:
   - type: list
     body: false
     titleAt: 2
     hideFinished: true
     open: center-peek
-    sort:
-      key: file.modified
-      order: ascending
