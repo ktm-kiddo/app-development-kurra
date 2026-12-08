@@ -4,3 +4,5 @@ kuraa-document-id: h58zjgvm
 ---
 
 ![](i-signed-into-the-website-and-all-the-github-backups-are.md.files/pasted-2026-12-08.png)
+
+![](i-signed-into-the-website-and-all-the-github-backups-are.md.files/pasted-2026-12-08-2.png)
