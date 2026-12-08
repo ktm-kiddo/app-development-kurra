@@ -11,3 +11,4 @@ title: Bug Reports
 |---|---|
 | a | asdf |
 | sadf | sadf |
+|  |  |
