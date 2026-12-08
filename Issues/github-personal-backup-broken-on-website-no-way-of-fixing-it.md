@@ -4,3 +4,5 @@ kuraa-document-id: hwcnr7bx
 ---
 
 ![](github-personal-backup-broken-on-website-no-way-of-fixing-it.md.files/pasted-2026-12-08.png)
+
+![](github-personal-backup-broken-on-website-no-way-of-fixing-it.md.files/pasted-2026-12-08-2.png)
