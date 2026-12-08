@@ -35,6 +35,7 @@ properties:
       - Massive
       - SO IMPORTANT
       - PLEASE DO THIS ALREADY
+  - key: file.created
 views:
   - type: list
     body: false
