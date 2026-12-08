@@ -42,3 +42,6 @@ views:
     titleAt: 2
     hideFinished: true
     open: center-peek
+    sort:
+      key: file.modified
+      order: ascending
