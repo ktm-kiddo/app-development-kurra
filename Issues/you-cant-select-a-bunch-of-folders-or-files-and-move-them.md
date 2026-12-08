@@ -3,3 +3,4 @@ title: YOU can’t select a bunch of folders or files and move them together to 
 kuraa-document-id: g2pa32py
 ---
 
+![](you-cant-select-a-bunch-of-folders-or-files-and-move-them.md.files/pasted-2026-12-08.png)
