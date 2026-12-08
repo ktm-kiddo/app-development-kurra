@@ -3,3 +3,6 @@ title: filtering a workspace set by checkmarks doesn't work. The up/down orienta
 kuraa-document-id: ioxmegcc
 ---
 
+![Screenshot 2026 12 08 at 9.34.40 PM](filtering-a-workspace-set-by-checkmarks-doesnt-work-the-up.md.files/screenshot-2026-12-08-at-9-34-40-pm.png)
+
+![Screenshot 2026 12 08 at 9.34.36 PM](filtering-a-workspace-set-by-checkmarks-doesnt-work-the-up.md.files/screenshot-2026-12-08-at-9-34-36-pm.png)
