@@ -38,6 +38,7 @@ properties:
   - key: file.modified
 views:
   - type: list
+    body: false
     titleAt: 2
     hideFinished: true
     open: side-peek
