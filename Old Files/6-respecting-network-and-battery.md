@@ -1,6 +1,7 @@
 ---
 title: "6. Respecting Network and Battery"
 kuraa-document-id: bbmeagfh
+icon: 🍏
 ---
 
 Design one "how much may I spend now" signal and the policy that uses it, for every device. Start with a design, not code.
