@@ -42,6 +42,3 @@ views:
     titleAt: 2
     hideFinished: true
     open: center-peek
-    sort:
-      key: in-process
-      order: descending
