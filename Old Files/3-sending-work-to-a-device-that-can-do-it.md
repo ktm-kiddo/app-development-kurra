@@ -3,7 +3,7 @@ title: "3. Sending work to a device that can do it"
 kuraa-document-id: 1mf504hj
 ---
 
-Design how Kuraa sends work to a device that can do it, in place of branches on what kind of device this is. Start with a design, not code.
+Design how Kuraa sends work to a device that can do it, in place of branches on what kind of device this is. Start with a design, not code. Here is some text
 
 Some work already goes elsewhere: on a phone, renders go to WebKit's WebAssembly (docs/decisions/0300); running code (R in Podman) is meant to go to a server for a device without Podman (0221 step 9). Generalised, each device says what it can do (run code in Podman, render with pandoc or Typst, and so on), and work goes to a capable device among the workspace's devices. That covers a phone, and equally a laptop without Podman.
 
