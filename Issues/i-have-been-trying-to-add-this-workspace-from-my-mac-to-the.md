@@ -1,5 +1,5 @@
 ---
-title: I have been trying to add this workspace from my Mac to the browser, and it JUST WONT ADD. The whole adding workspaces thing needs some more loading indicators, progress bars, speed, and something.
+title: I have been trying to add this workspace from my Mac to the browser, and it JUST WONT ADD. The whole adding workspaces thing needs some more loading indicators, progress bars, speed, and something. I deleted my device and reaadded it and the same issue happens with a different workspace. I think its the last workspace you add (the final one)
 kuraa-document-id: 58rjy76e
 ---
 
