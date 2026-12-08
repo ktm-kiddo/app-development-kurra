@@ -42,5 +42,5 @@ views:
     hideFinished: true
     sort:
       key: file.modified
-      order: ascending
+      order: descending
     open: center-peek
