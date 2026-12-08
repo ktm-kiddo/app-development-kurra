@@ -3,3 +3,4 @@ title: Not sure how I feel about the image emoji appearing when there is an imag
 kuraa-document-id: x7m7rieb
 ---
 
+![](not-sure-how-i-feel-about-the-image-emoji-appearing-when.md.files/pasted-2026-12-08.png)
