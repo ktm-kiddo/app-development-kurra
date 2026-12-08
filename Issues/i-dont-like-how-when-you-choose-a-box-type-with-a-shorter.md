@@ -3,3 +3,4 @@ title: I don't like how, when you choose a box type with a shorter name, the who
 kuraa-document-id: rog7a3uk
 ---
 
+![](i-dont-like-how-when-you-choose-a-box-type-with-a-shorter.md.files/pasted-2026-12-08.png)
