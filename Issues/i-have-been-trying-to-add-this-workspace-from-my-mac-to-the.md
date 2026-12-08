@@ -4,5 +4,3 @@ kuraa-document-id: 58rjy76e
 ---
 
 ![Screenshot 2026 12 08 at 11.22.37 AM](i-have-been-trying-to-add-this-workspace-from-my-mac-to-the.md.files/screenshot-2026-12-08-at-11-22-37-am.png)
-
-![](i-have-been-trying-to-add-this-workspace-from-my-mac-to-the.md.files/pasted-2026-12-08.png)
