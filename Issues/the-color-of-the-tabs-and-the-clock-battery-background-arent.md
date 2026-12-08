@@ -3,3 +3,4 @@ title: The color of the tabs and the clock/battery background aren’t continuou
 kuraa-document-id: f9anglr1
 ---
 
+![](the-color-of-the-tabs-and-the-clock-battery-background-arent.md.files/pasted-2026-12-08.png)
