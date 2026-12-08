@@ -13,20 +13,6 @@ title: Bug Reports
 | sadf | sadf |
 |  |  |
 
-```r
-library(ggplot2)
-
-ggplot(mpg, aes(x = displ, y = hwy)) +
-  geom_point(aes(color = class, size = cyl), alpha = 0.7) +
-  geom_smooth(method = "lm", se = FALSE, color = "red") +
-  labs(
-    title = "Engine Size vs. Highway Fuel Efficiency",
-    x = "Engine Displacement (Liters)",
-    y = "Highway MPG"
-  ) +
-  theme_minimal()
-```
-
 ```{r}
 library(ggplot2)
 
