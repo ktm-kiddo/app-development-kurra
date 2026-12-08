@@ -44,4 +44,4 @@ views:
     open: center-peek
     sort:
       key: in-process
-      order: ascending
+      order: descending
