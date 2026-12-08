@@ -3,3 +3,4 @@ title: Why is this not reachable, clickable, and disappears when you click on it
 kuraa-document-id: hpgrdr1q
 ---
 
+![](why-is-this-not-reachable-clickable-and-disappears-when-you.md.files/pasted-2026-12-08.png)
