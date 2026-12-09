@@ -8,7 +8,7 @@ Design one "how much may I spend now" signal and the policy that uses it, for ev
 
 Platforms say when a connection is costly or constrained, and when power is short:
 
-\- iOS: NWPathMonitor's isExpensive and isConstrained (Low Data Mode); ProcessInfo's isLowPowerModeEnabled and thermalState
+\- iOS: NWPathMonitor's isExpensive and isConstrained (Low Data Mode); ProcessInfo's isLowPowerModeEnabled and thermalState sadf bkme
 
 \- desktops: whether the computer is on battery
 
