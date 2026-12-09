@@ -3,3 +3,5 @@ title: No way to delete a workspace that is only yours? Can only remove the devi
 kuraa-document-id: wn3fnhvp
 in-process: true
 ---
+
+dasfasdf
