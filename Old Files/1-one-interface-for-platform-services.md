@@ -33,7 +33,7 @@ Deliver a decision record:
 
 \- which services come first
 
-\- options, with a recommendation
+- options, with a recommendation
 
 Then report to the owner and wait for their decision before writing code.
 
