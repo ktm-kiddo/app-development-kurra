@@ -41,7 +41,6 @@ views:
     body: false
     titleAt: 2
     hideFinished: true
-    open: side-peek
     sort:
       key: in-process
       order: descending
