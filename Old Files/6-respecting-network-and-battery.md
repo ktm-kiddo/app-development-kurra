@@ -14,9 +14,9 @@ Platforms say when a connection is costly or constrained, and when power is shor
 
 Today Kuraa ignores all of these.
 
-Start with an inventory of what Kuraa does in the background: dialling devices and keeping connections (Hyperswarm; 0327's reconnect work), syncing, search indexing, word counts, fetching tools and voices, and so on. Then design:
+Start with an inventory of what Kuraa does in the background: dialling devices and *keeping* connections (Hyperswarm; 0327's reconnect work), syncing, search *indexing*, word counts, fetching tools and voices, and so on. Then design:
 
-\- how the shell reports the signal to the host and the page
+\- how the shell reports the signal to the host **and** the page
 
 \- what each kind of work does under each state *italics* 
 
