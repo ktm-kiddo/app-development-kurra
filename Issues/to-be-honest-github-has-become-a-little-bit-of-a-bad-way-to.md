@@ -3,5 +3,6 @@ title: To be honest, GitHub has become a little bit of a bad way to do a persona
 kuraa-document-id: tri8dui0
 importance-to-mateo: Massive
 in-process: true
+done: true
 ---
 
