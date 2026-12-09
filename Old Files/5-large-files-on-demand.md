@@ -15,7 +15,7 @@ Weigh the options:
 
 \- pointer files in the manner of Git LFS
 
-\- a separate store for large contents
+\- a separate store for large contents d
 
 \- doing nothing
 
