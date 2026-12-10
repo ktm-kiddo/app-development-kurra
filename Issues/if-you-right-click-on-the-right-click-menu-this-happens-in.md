@@ -3,3 +3,4 @@ title: if you right click on the right click menu, this happens, in the website
 kuraa-document-id: q98wm12j
 ---
 
+![](if-you-right-click-on-the-right-click-menu-this-happens-in.md.files/pasted-2026-12-10.png)
