@@ -1,0 +1,8 @@
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "@76f2282a33919043164828c35188eed1d06ea7e2872db685a41353da927f807f.jsonld",
+  "type": "AnnotationPage",
+  "items": [
+    {"id":"urn:uuid:8d00d6e6-625f-4bfc-bb37-949148d07849","type":"Annotation","motivation":"commenting","created":"2026-12-10T11:36:28.279Z","modified":"2026-12-10T11:36:28.279Z","creator":{"color":"#942192","id":"urn:kuraa:person:76f2282a33919043164828c35188eed1d06ea7e2872db685a41353da927f807f","name":"Mateo Graif","type":"Person"},"body":{"format":"text/markdown","purpose":"commenting","type":"TextualBody","value":"hey"},"target":{"selector":[{"exact":"hey","prefix":"uraa-document-id: 1qlxzf0a\n---\n\n","suffix":"\n","type":"TextQuoteSelector"},{"end":186,"start":183,"type":"TextPositionSelector"}],"source":"../you-need-some-way-to-notify-the-person-theres-a-comment.md"}}
+  ]
+}
