@@ -1,0 +1,5 @@
+---
+title: ALL MY FOLDERS KEEP OPENING ON THEIR OWN. I SPEND HALF MY LIFE CLOSING THEM BACK UP AGSIN
+kuraa-document-id: 2fr3nole
+---
+
