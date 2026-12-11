@@ -3,3 +3,4 @@ title: In the sidebar, if I click on the thing that’s already open (issues) no
 kuraa-document-id: g21nmmyy
 ---
 
+![](in-the-sidebar-if-i-click-on-the-thing-thats-already-open.md.files/pasted-2026-12-11.png)
