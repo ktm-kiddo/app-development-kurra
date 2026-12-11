@@ -3,3 +3,4 @@ title: This search mode should automatically disappear if you close the sidebar 
 kuraa-document-id: a63io75y
 ---
 
+![](this-search-mode-should-automatically-disappear-if-you-close.md.files/pasted-2026-12-11.png)
