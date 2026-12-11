@@ -40,7 +40,7 @@ views:
   - type: list
     body: false
     titleAt: 2
-    open: beside
+    open: side-peek
     filter:
       - key: done
         op: unchecked
