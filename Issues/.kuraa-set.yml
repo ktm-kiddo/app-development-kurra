@@ -46,4 +46,4 @@ views:
         op: unchecked
     sort:
       key: file.modified
-      order: ascending
+      order: descending
