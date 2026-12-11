@@ -40,7 +40,6 @@ views:
   - type: list
     body: false
     titleAt: 2
-    hideFinished: true
     open: beside
     sort:
       key: file.modified
