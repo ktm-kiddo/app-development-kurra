@@ -3,3 +3,4 @@ title: The number of warnings communicates the information well, but makes the a
 kuraa-document-id: jr0d6wdz
 ---
 
+![](the-number-of-warnings-communicates-the-information-well-but.md.files/pasted-2026-12-11.png)
