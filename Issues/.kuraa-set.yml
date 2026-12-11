@@ -41,6 +41,9 @@ views:
     body: false
     titleAt: 2
     open: beside
+    filter:
+      - key: done
+        op: checked
     sort:
       key: file.modified
       order: ascending
