@@ -43,7 +43,7 @@ views:
     open: beside
     filter:
       - key: done
-        op: checked
+        op: unchecked
     sort:
       key: file.modified
       order: ascending
