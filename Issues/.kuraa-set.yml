@@ -42,5 +42,5 @@ views:
     titleAt: 2
     open: beside
     sort:
-      key: file.modified
+      key: in-process
       order: ascending
