@@ -43,5 +43,5 @@ views:
     hideFinished: true
     open: beside
     sort:
-      key: in-process
+      key: file.modified
       order: descending
