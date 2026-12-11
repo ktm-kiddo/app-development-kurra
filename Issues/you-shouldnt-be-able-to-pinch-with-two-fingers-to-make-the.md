@@ -3,3 +3,4 @@ title: You shouldn’t be able to pinch with two fingers to make the whole app z
 kuraa-document-id: 7wj5umk0
 ---
 
+![](you-shouldnt-be-able-to-pinch-with-two-fingers-to-make-the.md.files/pasted-2026-12-11.png)
