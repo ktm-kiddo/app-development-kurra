@@ -3,3 +3,4 @@ title: Why is iOS reccomending me to paste an image here. Either make pasting an
 kuraa-document-id: n30uo3xn
 ---
 
+![](why-is-ios-reccomending-me-to-paste-an-image-here-either.md.files/pasted-2026-12-11.png)
