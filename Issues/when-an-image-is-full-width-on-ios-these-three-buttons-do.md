@@ -3,3 +3,4 @@ title: When an image is full width on iOS, these three buttons do literally noth
 kuraa-document-id: g2qmdh4w
 ---
 
+![](when-an-image-is-full-width-on-ios-these-three-buttons-do.md.files/pasted-2026-12-11.png)
