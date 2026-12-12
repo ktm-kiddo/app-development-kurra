@@ -41,6 +41,9 @@ views:
     body: false
     titleAt: 2
     open: side-peek
+    filter:
+      - key: in-process
+        op: checked
     sort:
       key: file.modified
       order: descending
