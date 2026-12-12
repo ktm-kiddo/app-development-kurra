@@ -42,7 +42,7 @@ views:
     titleAt: 2
     open: side-peek
     filter:
-      - key: in-process
+      - key: done
         op: checked
     sort:
       key: file.modified
