@@ -43,7 +43,7 @@ views:
     open: side-peek
     filter:
       - key: done
-        op: checked
+        op: unchecked
     sort:
       key: file.modified
       order: descending
