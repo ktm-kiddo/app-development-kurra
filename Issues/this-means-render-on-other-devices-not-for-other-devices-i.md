@@ -1,0 +1,5 @@
+---
+title: This means render ON other devices, not for other devices. I see what you mean, but on works better here
+kuraa-document-id: f1tw6v08
+---
+
