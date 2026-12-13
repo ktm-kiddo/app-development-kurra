@@ -3,3 +3,4 @@ title: When you leave the app (but don’t close it) and then come back to it, i
 kuraa-document-id: tzarae1q
 ---
 
+![](when-you-leave-the-app-but-dont-close-it-and-then-come-back.md.files/pasted-2026-12-13.png)
